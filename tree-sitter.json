@@ -1,0 +1,34 @@
+{
+  "grammars": [
+    {
+      "name": "ballerina",
+      "camelcase": "Ballerina",
+      "scope": "source.ballerina",
+      "path": ".",
+      "file-types": [
+        "bal"
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Minimal tree-sitter grammar for Ballerina Swan Lake, used as the syntax-tree canvas for LSP semantic-token rendering in the Zed editor.",
+    "authors": [
+      {
+        "name": "David Stephenson"
+      }
+    ],
+    "links": {
+      "repository": "git+https://github.com/David-Stephenson/tree-sitter-ballerina.git"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true
+  }
+}
